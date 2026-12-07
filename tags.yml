@@ -1,0 +1,18 @@
+- id: ai
+  name: "AI"
+- id: asia
+  name: "Asia"
+- id: design
+  name: "Design"
+- id: europe
+  name: "Europe"
+- id: latin-america
+  name: "Latin America"
+- id: mobile
+  name: "Mobile"
+- id: no-code
+  name: "No-Code"
+- id: north-america
+  name: "North America"
+- id: web
+  name: "Web"

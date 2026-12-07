@@ -1,0 +1,9 @@
+name: "Django Stars"
+description: "Software development firm with 18 years of history, serving both Fortune 500 clients and growing companies, and listing MVP development among its services."
+source_url: "https://djangostars.com/"
+category: "MVP Development Agencies"
+tags:
+  - "web"
+icon_url: "https://icons.duckduckgo.com/ip3/djangostars.com.ico"
+markdown: "## Links\n\n- Website: <https://djangostars.com/>\n"
+updated_at: "2026-12-07 17:26"
