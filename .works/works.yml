@@ -5,7 +5,7 @@ items_name: Items
 paging_mode: paging
 copyright_year: 2026
 name: "Awesome MVP Agencies"
-initial_prompt: "A curated directory of agencies and studios that build minimum viable products for founders: web, mobile, AI and no-code MVPs, with location, services and stack. Categories: MVP Development Agencies, No-Code MVP Studios, AI Product Studios, Mobile App Studios, Venture Studios & Product Partners, Design-Led Product Studios. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
+initial_prompt: "A curated directory of agencies and studios that build minimum viable products for founders: web, mobile, AI and no-code MVPs, with the location each studio states. Categories: MVP Development Agencies, No-Code MVP Studios, AI Product Studios, Mobile App Studios, Venture Studios & Product Partners, Design-Led Product Studios. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
 providers:
   ai: openrouter
   search: tavily
@@ -27,7 +27,7 @@ settings:
     hero_badge_text: "MVP Development"
     hero_title: "Studios That Build"
     hero_title_gradient: "Your First Version"
-    hero_description: "A curated directory of agencies and studios that build minimum viable products for founders: web, mobile, AI and no-code MVPs, with location, services and stack."
+    hero_description: "A curated directory of agencies and studios that build minimum viable products for founders: web, mobile, AI and no-code MVPs, with the location each studio states."
 pagination:
   type: standard
   itemsPerPage: 12
