@@ -1,18 +1,19 @@
-company_name: "Awesome MVP Agencies"
+company_name: Awesome MVP Agencies
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome MVP Agencies"
-initial_prompt: "A curated directory of agencies and studios that build minimum viable products for founders: web, mobile, AI and no-code MVPs, with the location each studio states. Categories: MVP Development Agencies, No-Code MVP Studios, AI Product Studios, Mobile App Studios, Venture Studios & Product Partners, Design-Led Product Studios. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-mvp-agencies-website"
-company_website: "https://mvp-agencies.ever.works"
+name: Awesome MVP Agencies
+initial_prompt: "A curated directory of agencies and studios that build minimum
+  viable products for founders: web, mobile, AI and no-code MVPs, with the
+  location each studio states. Categories: MVP Development Agencies, No-Code MVP
+  Studios, AI Product Studios, Mobile App Studios, Venture Studios & Product
+  Partners, Design-Led Product Studios. For every item capture the official
+  website, a short factual description written fresh, the pricing model, and for
+  open-source items the repository and license."
+website_repo: ever-works/awesome-mvp-agencies-website
+company_website: https://mvp-agencies.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +25,12 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "MVP Development"
-    hero_title: "Studios That Build"
-    hero_title_gradient: "Your First Version"
-    hero_description: "A curated directory of agencies and studios that build minimum viable products for founders: web, mobile, AI and no-code MVPs, with the location each studio states."
+    hero_badge_text: MVP Development
+    hero_title: Studios That Build
+    hero_title_gradient: Your First Version
+    hero_description: "A curated directory of agencies and studios that build
+      minimum viable products for founders: web, mobile, AI and no-code MVPs,
+      with the location each studio states."
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +40,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
