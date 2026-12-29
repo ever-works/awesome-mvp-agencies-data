@@ -1,0 +1,11 @@
+name: "Grumsen Development"
+description: "Software studio in Esbjerg, Denmark that designs, develops and launches iOS and Android apps and builds React and Next.js websites."
+source_url: "https://grumsendev.dk/"
+category: "Mobile App Studios"
+tags:
+  - "mobile"
+  - "web"
+  - "europe"
+icon_url: "https://icons.duckduckgo.com/ip3/grumsendev.dk.ico"
+markdown: "## Details\n\n- Location: Esbjerg, Denmark\n- Services: iOS and Android apps in Swift and Flutter, websites and web apps in React and Next.js, system integrations. App projects start with a prototype and a limited first version.\n- Site language: Danish\n\n## Links\n\n- Website: <https://grumsendev.dk/>\n- App development: <https://grumsendev.dk/services/app-development>\n"
+updated_at: "2026-12-29 08:13"
